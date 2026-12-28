@@ -25,8 +25,14 @@ if [ -f "languages/$domain-de_DE.po" ]; then
 		"languages/$domain-de_DE.po" > "languages/$domain-de_DE_formal.po"
 fi
 
-# JSON files for the block editor script; --no-purge keeps its strings in the PO for make-mo/make-php.
-"$wp_bin" i18n make-json languages --no-purge
+# JSON files for the block editor scripts. Older WP-CLI removes their strings from the PO unless told not
+# to, and make-mo/make-php below still need them; current WP-CLI keeps them and rejects the option.
+make_json_help="$("$wp_bin" help i18n make-json 2>&1 || true)"
+if [[ "$make_json_help" == *purge* ]]; then
+	"$wp_bin" i18n make-json languages --no-purge
+else
+	"$wp_bin" i18n make-json languages
+fi
 "$wp_bin" i18n make-mo languages
 "$wp_bin" i18n make-php languages
 
