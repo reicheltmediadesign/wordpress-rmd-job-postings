@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rmd/job-list",
+	"title": "Job list",
+	"category": "widgets",
+	"icon": "businessperson",
+	"description": "The jobs that are open right now, each with a link to its page. Shows nothing while no job is open.",
+	"keywords": [ "jobs", "career", "vacancies" ],
+	"textdomain": "rmd-job-postings",
+	"attributes": {
+		"headingLevel": {
+			"type": "number",
+			"default": 3
+		},
+		"showMeta": {
+			"type": "boolean",
+			"default": true
+		},
+		"showExcerpt": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js",
+	"style": "rmd-job-postings",
+	"editorStyle": "rmd-job-postings-editor",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,46 @@
+/**
+ * RMD Job Postings – block editor only: the frame around the two conditional
+ * containers and the note of an empty job list. None of this reaches the site.
+ */
+
+.rmd-jp-when {
+	padding: 0.75rem 1rem 1rem;
+	border: 1px dashed #949494;
+	border-radius: 2px;
+}
+
+.rmd-jp-when--open {
+	border-color: #007017;
+}
+
+.rmd-jp-when--none {
+	border-color: #996800;
+}
+
+.rmd-jp-when__label {
+	margin: 0 0 0.75rem;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: #1e1e1e;
+}
+
+.rmd-jp-when--open > .rmd-jp-when__label {
+	color: #007017;
+}
+
+.rmd-jp-when--none > .rmd-jp-when__label {
+	color: #996800;
+}
+
+.rmd-jp-editor-note {
+	margin: 0;
+	padding: 1rem;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 13px;
+	color: #50575e;
+	background: #f0f0f1;
+}

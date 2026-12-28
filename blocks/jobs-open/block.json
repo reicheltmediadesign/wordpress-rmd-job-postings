@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rmd/jobs-open",
+	"title": "Open jobs",
+	"category": "widgets",
+	"icon": "yes-alt",
+	"description": "A container whose content only shows while at least one job is open, for example an introduction above the job list.",
+	"keywords": [ "jobs", "career", "condition" ],
+	"textdomain": "rmd-job-postings",
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"className": false,
+		"customClassName": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "rmd-job-postings-editor",
+	"render": "file:./render.php"
+}

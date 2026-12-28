@@ -1,0 +1,384 @@
+# German translation of RMD Job Postings (formal "Sie").
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: RMD Job Postings 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/reicheltmediadesign/wordpress-rmd-job-postings/issues\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: rmd-job-postings\n"
+
+msgid "RMD Job Postings requires PHP %1$s or newer. This site runs PHP %2$s, so the plugin stays inactive."
+msgstr "RMD Job Postings benötigt PHP %1$s oder neuer. Diese Website läuft mit PHP %2$s, daher bleibt das Plugin inaktiv."
+
+msgid "Job postings with their own pages, a list block, fallback content while no job is open and JobPosting structured data for Google."
+msgstr "Stellenanzeigen mit eigenen Seiten, Stellenliste, Inhalt für Zeiten ohne offene Stelle und strukturierten Daten (JobPosting) für Google."
+
+msgid "Jobs"
+msgstr "Stellenanzeigen"
+
+msgid "Job"
+msgstr "Stellenanzeige"
+
+msgid "All jobs"
+msgstr "Alle Stellenanzeigen"
+
+msgid "Add job"
+msgstr "Stellenanzeige hinzufügen"
+
+msgid "Add new job"
+msgstr "Neue Stellenanzeige hinzufügen"
+
+msgid "Edit job"
+msgstr "Stellenanzeige bearbeiten"
+
+msgid "New job"
+msgstr "Neue Stellenanzeige"
+
+msgid "View job"
+msgstr "Stellenanzeige ansehen"
+
+msgid "Search jobs"
+msgstr "Stellenanzeigen durchsuchen"
+
+msgid "No jobs found."
+msgstr "Keine Stellenanzeigen gefunden."
+
+msgid "No jobs in the trash."
+msgstr "Keine Stellenanzeigen im Papierkorb."
+
+msgid "Job published."
+msgstr "Stellenanzeige veröffentlicht."
+
+msgid "Job updated."
+msgstr "Stellenanzeige aktualisiert."
+
+msgid "Job saved."
+msgstr "Stellenanzeige gespeichert."
+
+msgid "Job submitted for review."
+msgstr "Stellenanzeige zur Durchsicht eingereicht."
+
+msgid "Job scheduled."
+msgstr "Stellenanzeige geplant."
+
+msgid "Job draft updated."
+msgstr "Entwurf der Stellenanzeige aktualisiert."
+
+msgid "Job moved to the trash."
+msgstr "Stellenanzeige in den Papierkorb verschoben."
+
+msgid "Job reverted to draft. It is closed now."
+msgstr "Stellenanzeige auf Entwurf zurückgesetzt. Sie ist jetzt geschlossen."
+
+msgid "Job postings managed by RMD Job Postings."
+msgstr "Stellenanzeigen, verwaltet mit RMD Job Postings."
+
+msgid "Full-time"
+msgstr "Vollzeit"
+
+msgid "Part-time"
+msgstr "Teilzeit"
+
+msgid "Freelance"
+msgstr "Freie Mitarbeit"
+
+msgid "Temporary"
+msgstr "Befristet"
+
+msgid "Internship"
+msgstr "Praktikum"
+
+msgid "Volunteer"
+msgstr "Ehrenamt"
+
+msgid "Paid per day"
+msgstr "Tageweise"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+msgid "per hour"
+msgstr "pro Stunde"
+
+msgid "per day"
+msgstr "pro Tag"
+
+msgid "per week"
+msgstr "pro Woche"
+
+msgid "per month"
+msgstr "pro Monat"
+
+msgid "per year"
+msgstr "pro Jahr"
+
+msgid "Employment"
+msgstr "Anstellung"
+
+msgid "Location"
+msgstr "Arbeitsort"
+
+msgid "Salary"
+msgstr "Gehalt"
+
+msgid "Apply now"
+msgstr "Jetzt bewerben"
+
+msgid "This position has been filled and is no longer open."
+msgstr "Diese Stelle ist besetzt und nicht mehr ausgeschrieben."
+
+msgid "Current jobs"
+msgstr "Aktuelle Stellenanzeigen"
+
+msgid "Job details"
+msgstr "Angaben zur Stelle"
+
+msgid "The job is open while it is published. Set it back to draft once the position is filled: it then disappears from the site and from the data for search engines."
+msgstr "Die Stelle ist ausgeschrieben, solange sie veröffentlicht ist. Setzen Sie sie auf Entwurf zurück, sobald sie besetzt ist: Sie verschwindet dann von der Website und aus den Daten für Suchmaschinen."
+
+msgid "Valid through"
+msgstr "Gültig bis"
+
+msgid "After this day the job closes by itself. Leave empty for a job without an end date."
+msgstr "Nach diesem Tag schließt die Stellenanzeige von selbst. Leer lassen für eine Stelle ohne Enddatum."
+
+msgid "Extend automatically"
+msgstr "Automatisch verlängern"
+
+msgid "Moves the date on by one month whenever it is less than a week away. The job then only ends when you set it back to draft."
+msgstr "Verschiebt das Datum jeweils um einen Monat, sobald es weniger als eine Woche entfernt ist. Die Stellenanzeige endet dann erst, wenn Sie sie auf Entwurf zurücksetzen."
+
+msgid "from"
+msgstr "von"
+
+msgid "to"
+msgstr "bis"
+
+msgid "Period"
+msgstr "Zeitraum"
+
+msgid "Optional, gross. One amount or a range."
+msgstr "Optional, brutto. Ein Betrag oder eine Spanne."
+
+msgid "Street and number"
+msgstr "Straße und Hausnummer"
+
+msgid "Postcode"
+msgstr "Postleitzahl"
+
+msgid "Town"
+msgstr "Ort"
+
+msgid "Region or state"
+msgstr "Bundesland oder Region"
+
+msgid "Country code (e.g. DE)"
+msgstr "Ländercode (z. B. DE)"
+
+msgid "Only fill this in when the job is at a different place than the address in the settings."
+msgstr "Nur ausfüllen, wenn die Stelle an einem anderen Ort ist als die Adresse in den Einstellungen."
+
+msgid "Apply via"
+msgstr "Bewerbung über"
+
+msgid "Web address of a form or an e-mail address for the \"Apply now\" button. Empty uses the one from the settings."
+msgstr "Webadresse eines Formulars oder eine E-Mail-Adresse für den Button „Jetzt bewerben“. Leer übernimmt die Angabe aus den Einstellungen."
+
+msgid "State"
+msgstr "Status"
+
+msgid "Open"
+msgstr "Ausgeschrieben"
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Closed"
+msgstr "Geschlossen"
+
+msgid "No end date"
+msgstr "Kein Enddatum"
+
+msgid "extends automatically"
+msgstr "verlängert sich automatisch"
+
+msgid "Job postings settings"
+msgstr "Einstellungen für Stellenanzeigen"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Jobs are not yet passed on to search engines: the name of the organisation or the town of the address is missing."
+msgstr "Stellenanzeigen werden noch nicht an Suchmaschinen übergeben: Der Name des Unternehmens oder der Ort der Adresse fehlt."
+
+msgid "Open the settings"
+msgstr "Einstellungen öffnen"
+
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Sie haben leider keine Berechtigung, auf diese Seite zuzugreifen."
+
+msgid "Hiring organisation"
+msgstr "Arbeitgeber"
+
+msgid "Passed on to search engines with every job. Empty fields use the value shown in grey."
+msgstr "Wird mit jeder Stellenanzeige an Suchmaschinen übergeben. Leere Felder verwenden den grau angezeigten Wert."
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Logo (address of the image)"
+msgstr "Logo (Adresse des Bildes)"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Where the jobs are. A job can name a different place."
+msgstr "Der Arbeitsort der Stellen. Eine Stellenanzeige kann einen anderen Ort nennen."
+
+msgid "Applications"
+msgstr "Bewerbungen"
+
+msgid "Web address of a form or an e-mail address for the \"Apply now\" button. A job can name its own. Without one there is no button."
+msgstr "Webadresse eines Formulars oder eine E-Mail-Adresse für den Button „Jetzt bewerben“. Eine Stellenanzeige kann eine eigene nennen. Ohne Angabe gibt es keinen Button."
+
+msgid "Direct application"
+msgstr "Direktbewerbung"
+
+msgid "Applicants can apply on this website itself"
+msgstr "Die Bewerbung ist direkt auf dieser Website möglich"
+
+msgid "Tick this only if the job page leads straight to a form on this website. Search engines are told so (directApply)."
+msgstr "Nur ankreuzen, wenn die Seite der Stelle direkt zu einem Formular auf dieser Website führt. Suchmaschinen wird das mitgeteilt (directApply)."
+
+msgid "Currency of salaries"
+msgstr "Währung der Gehälter"
+
+msgid "Three letters, e.g. EUR."
+msgstr "Drei Buchstaben, z. B. EUR."
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Address of the job pages"
+msgstr "Adresse der Stellenseiten"
+
+#. translators: %s: example address
+msgid "First part of the address, e.g. %s"
+msgstr "Erster Teil der Adresse, z. B. %s"
+
+msgid "Page with the job list"
+msgstr "Seite mit der Stellenliste"
+
+msgid "— None —"
+msgstr "— Keine —"
+
+msgid "A job past its date links to this page."
+msgstr "Eine abgelaufene Stellenanzeige verweist auf diese Seite."
+
+msgid "Job page"
+msgstr "Seite der Stelle"
+
+msgid "Show employment, location, salary and the \"Apply now\" button around the description"
+msgstr "Anstellung, Arbeitsort, Gehalt und den Button „Jetzt bewerben“ um die Beschreibung herum anzeigen"
+
+msgid "Search engines"
+msgstr "Suchmaschinen"
+
+msgid "Pass open jobs on to search engines (schema.org JobPosting)"
+msgstr "Ausgeschriebene Stellen an Suchmaschinen übergeben (schema.org JobPosting)"
+
+msgid "Only open jobs are passed on. A job set back to draft or past its date is left out at once."
+msgstr "Nur ausgeschriebene Stellen werden übergeben. Eine auf Entwurf zurückgesetzte oder abgelaufene Stelle entfällt sofort."
+
+msgid "Uninstall"
+msgstr "Deinstallation"
+
+msgid "Delete all jobs and settings when the plugin is deleted"
+msgstr "Alle Stellenanzeigen und Einstellungen löschen, wenn das Plugin gelöscht wird"
+
+msgid "How the career page switches by itself"
+msgstr "So schaltet die Karriere-Seite von selbst um"
+
+msgid "Create each position under Jobs → Add job. Publishing opens it, setting it back to draft closes it."
+msgstr "Legen Sie jede Stelle unter Stellenanzeigen → Stellenanzeige hinzufügen an. Veröffentlichen schreibt sie aus, Zurücksetzen auf Entwurf schließt sie."
+
+msgid "On your career page, insert the block \"Open jobs\". Put an introduction and the block \"Job list\" into it. All of this only shows while at least one job is open."
+msgstr "Fügen Sie auf Ihrer Karriere-Seite den Block „Offene Stellen“ ein. Setzen Sie eine Einleitung und den Block „Stellenliste“ hinein. All das erscheint nur, solange mindestens eine Stelle ausgeschrieben ist."
+
+msgid "Below it, insert the block \"No open jobs\" and write the general information into it, for example that unsolicited applications are welcome. This only shows while no job is open."
+msgstr "Fügen Sie darunter den Block „Keine offenen Stellen“ ein und schreiben Sie die allgemeinen Informationen hinein, zum Beispiel, dass Initiativbewerbungen willkommen sind. Das erscheint nur, solange keine Stelle ausgeschrieben ist."
+
+msgid "In the classic editor the same works with shortcodes:"
+msgstr "Im klassischen Editor geht dasselbe mit Shortcodes:"
+
+msgid "Display"
+msgstr "Darstellung"
+
+msgid "Heading level of the job titles"
+msgstr "Überschriftenebene der Stellentitel"
+
+msgid "Show employment and location"
+msgstr "Anstellung und Arbeitsort anzeigen"
+
+msgid "Show excerpt"
+msgstr "Textauszug anzeigen"
+
+msgid "No job is open at the moment. On the site this block shows nothing then."
+msgstr "Zurzeit ist keine Stelle ausgeschrieben. Auf der Website zeigt dieser Block dann nichts an."
+
+msgid "Shown while at least one job is open"
+msgstr "Sichtbar, solange mindestens eine Stelle ausgeschrieben ist"
+
+msgid "Shown while no job is open"
+msgstr "Sichtbar, solange keine Stelle ausgeschrieben ist"
+
+msgctxt "block title"
+msgid "Job list"
+msgstr "Stellenliste"
+
+msgctxt "block description"
+msgid "The jobs that are open right now, each with a link to its page. Shows nothing while no job is open."
+msgstr "Die aktuell ausgeschriebenen Stellen, jeweils mit Link zu ihrer Seite. Zeigt nichts an, solange keine Stelle ausgeschrieben ist."
+
+msgctxt "block title"
+msgid "Open jobs"
+msgstr "Offene Stellen"
+
+msgctxt "block description"
+msgid "A container whose content only shows while at least one job is open, for example an introduction above the job list."
+msgstr "Ein Bereich, dessen Inhalt nur erscheint, solange mindestens eine Stelle ausgeschrieben ist, zum Beispiel eine Einleitung über der Stellenliste."
+
+msgctxt "block title"
+msgid "No open jobs"
+msgstr "Keine offenen Stellen"
+
+msgctxt "block description"
+msgid "A container whose content only shows while no job is open, for example a note that unsolicited applications are welcome."
+msgstr "Ein Bereich, dessen Inhalt nur erscheint, solange keine Stelle ausgeschrieben ist, zum Beispiel ein Hinweis, dass Initiativbewerbungen willkommen sind."
+
+msgctxt "block keyword"
+msgid "jobs"
+msgstr "Stellen"
+
+msgctxt "block keyword"
+msgid "career"
+msgstr "Karriere"
+
+msgctxt "block keyword"
+msgid "vacancies"
+msgstr "Stellenangebote"
+
+msgctxt "block keyword"
+msgid "condition"
+msgstr "Bedingung"
+
+msgctxt "block keyword"
+msgid "fallback"
+msgstr "Ersatzinhalt"
