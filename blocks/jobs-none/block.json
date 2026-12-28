@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rmd/jobs-none",
+	"title": "No open jobs",
+	"category": "widgets",
+	"icon": "dismiss",
+	"description": "A container whose content only shows while no job is open, for example a note that unsolicited applications are welcome.",
+	"keywords": [ "jobs", "career", "fallback" ],
+	"textdomain": "rmd-job-postings",
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"className": false,
+		"customClassName": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "rmd-job-postings-editor",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,90 @@
+/**
+ * RMD Job Postings – frontend styles.
+ *
+ * Deliberately plain: type, colours and link styles come from the theme.
+ * Adjust the look with these custom properties (set them on :root or any
+ * ancestor); the fallbacks live in var(), so every theme value wins.
+ *
+ *   --rmd-jp-gap            space between the jobs of a list (1.5rem)
+ *   --rmd-jp-border         line between jobs and around the facts (1px solid, 20% of the text colour)
+ *   --rmd-jp-meta-color     colour of employment/location below a title (inherit)
+ *   --rmd-jp-meta-size      font size of that line (0.9em)
+ *   --rmd-jp-notice-bg      background of the "position filled" notice (10% of the text colour)
+ *
+ * Classes:
+ *   .rmd-jp-list, .rmd-jp-list__item, __title, __meta, __excerpt, __more
+ *   .rmd-jp-facts, .rmd-jp-facts__row (--employment, --location, --salary)
+ *   .rmd-jp-apply, .rmd-jp-apply__button
+ *   .rmd-jp-closed
+ */
+
+.rmd-jp-list {
+	list-style: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.rmd-jp-list__item {
+	margin: 0;
+	padding: var(--rmd-jp-gap, 1.5rem) 0;
+	border-top: var(--rmd-jp-border, 1px solid color-mix(in srgb, currentcolor 20%, transparent));
+}
+
+.rmd-jp-list__item:first-child {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.rmd-jp-list__title {
+	margin: 0 0 0.25em;
+}
+
+.rmd-jp-list__meta {
+	margin: 0 0 0.5em;
+	color: var(--rmd-jp-meta-color, inherit);
+	font-size: var(--rmd-jp-meta-size, 0.9em);
+}
+
+.rmd-jp-list__excerpt {
+	margin: 0 0 0.5em;
+}
+
+.rmd-jp-list__more {
+	margin: 0;
+}
+
+.rmd-jp-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 2rem;
+	margin: 0 0 1.5rem;
+	padding: 1rem 0;
+	border-top: var(--rmd-jp-border, 1px solid color-mix(in srgb, currentcolor 20%, transparent));
+	border-bottom: var(--rmd-jp-border, 1px solid color-mix(in srgb, currentcolor 20%, transparent));
+}
+
+.rmd-jp-facts__row {
+	margin: 0;
+}
+
+.rmd-jp-facts dt {
+	margin: 0;
+	font-size: var(--rmd-jp-meta-size, 0.9em);
+	font-weight: 400;
+	color: var(--rmd-jp-meta-color, inherit);
+}
+
+.rmd-jp-facts dd {
+	margin: 0;
+	font-weight: 600;
+}
+
+.rmd-jp-apply {
+	margin-top: 2rem;
+}
+
+.rmd-jp-closed {
+	margin: 0 0 1.5rem;
+	padding: 1rem 1.25rem;
+	background: var(--rmd-jp-notice-bg, color-mix(in srgb, currentcolor 10%, transparent));
+}
